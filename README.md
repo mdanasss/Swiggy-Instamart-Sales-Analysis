@@ -38,11 +38,11 @@ The landing page provides the project's branding and navigation interface.
 
 ### 2. Business Overview
 Provides a comprehensive overview of business performance, including total sales, orders, average ratings, shop sizes, and category-wise sales.
-![Business Overview](Overview.webp)
+![Business Overview](Overview.png)
 
 ### 3. Sales Analysis Dashboard
 Provides a detailed analysis of sales distribution across different shop types, city tiers, product categories, and shop sizes.
-![Sales Analysis](Dashboard.webp)
+![Sales Analysis](Dashboard.png)
 
 ## 🔍 Key Analysis Areas
 - **Category-wise Sales:** Analyzing sales contributions from different product categories.
